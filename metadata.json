@@ -1,0 +1,6 @@
+{
+  "name": "StreamTV",
+  "description": "Android TV browser for french-stream.net with built-in ad, tracker, and popup blocking plus D-pad remote cursor navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
